@@ -1,0 +1,78 @@
+*
+{
+  margin: 0;
+  padding: 0;
+}
+.form-switch
+{
+  margin-right: 20px;
+}
+.navbar
+{
+  margin-top: 0.5px;
+}
+.textUtil
+{
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  min-height: 80vh;
+  padding-left: 100px;
+}
+.form-floating
+{
+  /* background-color: purple; */
+  height: 40vh;
+  width: 80vw;
+  /* padding: 10px 10px; */
+}
+.form-control2
+{
+  height: 90%;
+  border: 1px solid black;
+  border-radius: 10px;
+  width: 100%;
+  padding: 15px;
+}
+.all-btns
+{
+  display: flex;
+  gap: 10px;
+}
+.Text-summary
+{
+  min-height: 200px;
+  margin-top: 25px;
+  margin-bottom: 15px;
+  border-radius:10px;
+  width: 80vw;
+  border: 1px solid black;
+  padding: 10px 15px;
+}
+.Aleart-box
+{
+  min-height: 50px;
+}
+@media only screen and (max-width:990px)
+{
+  .form-switch
+  {
+    margin-right: 0px;
+    margin-bottom: 20px;
+  }
+}
+@media only screen and (max-width:700px)
+{
+  .textUtil
+  {
+    align-items: center;
+    padding-left: 0px;
+  }
+}
+@media only screen and (max-width:550px)
+{
+  .all-btns
+  {
+    flex-direction: column;
+  }
+}
